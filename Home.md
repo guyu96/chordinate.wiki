@@ -1,0 +1,3 @@
+## Overview
+
+Chordinate™ is an Android/iOS app intended to help musicians master chord fluency. Users are able to build customized chord sequences and chordinate™ will play the chords back at the user-specified tempo. The app also stores user practice statistics, including all the previous chords and sequences the user has practiced, how many times they have played each chord or sequence, and a progress bar showing improvements in the user’s chord-switching speed. Chordinate™ also includes challenge modes. The speed challenge will repeat the same sequence of chords indefinitely while slowly increasing the tempo until the user hits pause. The shuffle challenge will generate a sequence consisting of every chord that the user has played in a random order.
